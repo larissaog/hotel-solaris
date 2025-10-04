@@ -1,0 +1,98 @@
+body{
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    font-size: 50px;
+}
+
+nav{
+    background-color: rgb(31, 31, 117);
+    text-align: center;
+   
+ 
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    font-size: 20px;
+ 
+    
+}
+
+
+header{
+    background-image: url(imagens/foto-01.png);
+    background-repeat: no-repeat;
+    background-size: cover  ;
+    padding-bottom: 30px;
+}
+
+
+
+#redessociais{
+    /* faz o texto ir para a esquerda */
+    text-align: right;
+    margin: 10px 30px 0px 0px;
+    filter: invert(100%);
+}
+
+
+#redessociais img{
+    width: 30px;
+}
+
+h1{
+    text-align: center;
+    background-color: #fff;
+    color: #A0522D;
+    margin: 0px 200px 0px 200px;
+    border-radius: 7px
+}
+
+
+/* passar para emilly */
+
+.chamada{
+    text-align: center;
+    background-color: #A0522D;
+    color: white;
+    margin: 50px 200px 50px 200px;
+
+}
+
+
+h2{
+    text-align: center;
+    background-color: #A0522D;
+    color: #FFF;
+    font-size: 30px;
+
+}
+
+p{
+ background-color: #FFFFE0;
+ font-size: 20px;
+ padding: 5px;
+}
+
+.informacao{
+    display: inline-block;
+    width: 300px;
+    text-align: center;
+    margin: 20px;
+}
+
+
+.centro{
+    /* display: flex;
+    justify-content: center; */
+    text-align: center;
+
+}
+
+
+footer p{
+    color: white;
+    font-size: ;
+}
